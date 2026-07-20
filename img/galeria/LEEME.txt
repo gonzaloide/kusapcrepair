@@ -1,0 +1,48 @@
+CÓMO FUNCIONA LA GALERÍA DE "TRABAJOS REALIZADOS"
+====================================================
+
+La sección de Galería en index.html ya NO usa 8 fotos genéricas fijas
+(galeria-01.jpg ... galeria-08.jpg). Ahora está armada como "casos":
+cada caso es una tarjeta con foto de ANTES / DESPUÉS (o una sola foto
+de impacto cuando no hay foto de "después") más un título y una
+descripción corta.
+
+Las fotos y videos reales de esta carpeta se llaman 1.jpeg, 2.jpeg,
+... 31.jpeg y Vid1.mp4 ... Vid4.mp4. Cada <img> o <video> en la
+sección <!-- Galería --> de index.html apunta directamente a uno de
+esos archivos por su nombre (ej. src="img/galeria/9.jpeg").
+
+CÓMO AGREGAR UN NUEVO CASO
+--------------------------
+1. Copia tus fotos nuevas a esta carpeta con cualquier nombre (ideal
+   que no se repita con las que ya existen).
+2. En index.html, dentro de <section class="galeria" id="galeria">,
+   copia un bloque completo <article class="caso">...</article> y
+   reemplaza:
+   - El/los src="img/galeria/....jpeg" por tus archivos nuevos.
+   - El alt="" de cada imagen (descripción real de la foto).
+   - El data-caption="" de cada <figure> (texto que aparece en el
+     lightbox al ampliar la foto).
+   - El <h3> y el <p> dentro de .caso-body (título y descripción del
+     trabajo).
+3. Si tienes foto de "antes" y "después", usa el bloque con dos
+   <figure> dentro de "caso-comparativa". Si solo tienes una foto de
+   impacto, usa "caso-comparativa caso-comparativa-single" con un
+   solo <figure>.
+
+CÓMO AGREGAR UN VIDEO NUEVO
+----------------------------
+Dentro de <div class="videos-grid">, copia un bloque <video
+class="proceso-video" muted loop playsinline preload="none"
+controls>...</video> y cambia el src del <source> por tu archivo
+nuevo. Los videos se reproducen automáticamente (en mute) solo
+mientras están a la vista, así no afectan la velocidad de carga.
+
+RECOMENDACIONES
+----------------
+- Formato horizontal o cuadrado funciona mejor que vertical en las
+  fotos de "antes/después" (se recortan a 220px de alto).
+- Peso recomendado por foto: menos de 500KB.
+- Los videos pesan varios MB cada uno; si el sitio empieza a sentirse
+  lento, considera comprimirlos (HandBrake, o exportarlos en menor
+  resolución) antes de subirlos al repositorio.
