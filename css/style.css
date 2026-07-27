@@ -648,6 +648,53 @@ ul { list-style: none; }
 .lightbox-close:hover { border-color: var(--accent); color: var(--accent); }
 
 /* ===== Contacto ===== */
+/* ===== Reseñas ===== */
+.resenas { padding: 100px 0; background: var(--bg-alt); }
+
+.resenas-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+}
+
+.resena-card {
+  flex: 1 1 320px;
+  max-width: 380px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  padding: 28px;
+}
+
+.resena-stars {
+  color: #ffc107;
+  font-size: 1.6rem;
+  letter-spacing: 3px;
+  margin-bottom: 14px;
+}
+
+.resena-servicio {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+}
+
+.resena-quote {
+  font-size: 1.02rem;
+  margin-bottom: 18px;
+}
+
+.resena-autor { font-weight: 600; margin-top: auto; }
+
+.resena-autor span {
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
 .contacto { padding: 100px 0; }
 
 .contacto-wrap {
@@ -783,6 +830,6 @@ ul { list-style: none; }
 
 @media (max-width: 480px) {
   .hero { padding: 60px 0 70px; }
-  .servicios, .historia, .galeria, .contacto { padding: 64px 0; }
+  .servicios, .historia, .galeria, .resenas, .contacto { padding: 64px 0; }
   .caso-foto img { height: 180px; }
 }
